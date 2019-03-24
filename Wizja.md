@@ -1,5 +1,5 @@
 # Wstęp
-Celem projektu jest dodanie nowej gry do istniejącego projektu infun, oraz poprawa jednej istniejącej już gry. Infun jest systemem umożliwiającym rywalizację pomiędzy osobami poprzez jednoosobowe gry przeglądarkowe. Nową grą będzie gra w stylu Ant Smasher (z ograniczoną szatą graficzną). Istniejącą grą będzie ... .
+Celem projektu jest dodanie nowej gry do istniejącego projektu infun, oraz poprawa jednej istniejącej już gry. Infun jest systemem umożliwiającym rywalizację pomiędzy osobami poprzez jednoosobowe gry przeglądarkowe. Nową grą będzie gra w stylu Ant Smasher (z ograniczoną szatą graficzną). Istniejącą grą będzie Snake.
 
 # Opis użytkownika i współpracujących systemów
 
@@ -25,6 +25,13 @@ Gry w stylu Ant Smasher polegają na zgniataniu owadów poruszających się z g�
 4. gra powinna być przystosowana do ekranów mobilnych.
 5. responsywność
 
+# Snake
+Naszym celem jest wykonanie następujących poprawek w grze snake:
+1. zmiana koloru planszy na biały.
+2. dodanie złego jedzenie, które powoduje śmierć węża.
+3. zmiana lub poprawa algorytmu trudności od wieku- przy niskim wieku gracza gra traci wszelką grywalność z powodu  małejprędkości węża 
 
-
-
+# Alternatywne gry
+* duckhunt
+* flappy bird
+* pacman
