@@ -1,0 +1,2 @@
+# Wstęp
+Celem projektu jest dodanie nowej gry do istniejącego projektu infun, oraz poprawa jednej istniejącej już gry. Infun jest systemem umożliwiającym rywalizację pomiędzy osobami poprzez jednoosobowe gry przeglądarkowe. Nową grą będzie gra w stylu Ant Smasher (z ograniczoną szatą graficzną). Istniejącą grą będzie ... .
