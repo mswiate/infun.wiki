@@ -29,7 +29,8 @@ Gry w stylu Ant Smasher polegają na zgniataniu owadów poruszających się z g�
 Naszym celem jest wykonanie następujących poprawek w grze snake:
 1. zmiana koloru planszy na biały.
 2. dodanie złego jedzenie, które powoduje śmierć węża.
-3. zmiana lub poprawa algorytmu trudności od wieku- przy niskim wieku gracza gra traci wszelką grywalność z powodu  małejprędkości węża 
+3. zmiana lub poprawa algorytmu trudności od wieku- przy niskim wieku gracza gra traci wszelką grywalność z powodu  małej prędkości węża 
+4. usunięcie strzałek- dodanie swipe'a dla szystkich przeglądarek
 
 # Alternatywne gry
 * duckhunt
