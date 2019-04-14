@@ -38,3 +38,13 @@ Wynik := A / 20
 
 ## Instrukcja
 Zmiażdż 20 mrówek; omijaj osy; nie omijaj mrówek.
+
+# Snake
+
+Zmiana w grafice - zmiana koloru planszy na biały.
+Zmiany scenariuszu-dodanie złego jedzenia.
+Zmiany  mechanice: 
+* usunięcie strzałek
+* nowy algorytm oblicznia wieku gracza:
+** mniejszy wpływ wieku gracza na szybkość węża
+** mniejsza długość węża potrzebna do wygrania dla młodszych graczy- pozoli to na spędzenie takej samej ilośći czasu na grze dla starszych i młodszych graczy
