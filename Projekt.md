@@ -1,5 +1,8 @@
 # Ant Smasher
 
+## Źródło
+https://github.com/Kaelinator/AGAD/tree/master/Ant%20Smasher
+
 ## Licencja
 GPLv3.0- możliwość zmiany na MIT.
 
